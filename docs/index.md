@@ -42,24 +42,18 @@ Replace this with a description of what you observed after making the change.
 Did it match your prediction?
 Briefly explain.
 
-## Custom Project (OPTIONAL in Module 1)
+## Custom Project
 
 Describe your first exploration of the smart sales data.
 
-### Basis and Data
+This section is optional in Module 1.
 
-Describe the raw data files in `data/raw/`.
+Complete the sections that fit this project.
+Leave the others for later.
 
-Include:
+### Business Goal
 
-- The three data files and what each contains
-- The data source and how it was generated
-- Any data quality issues you noticed
-- Any important limitations or assumptions
-
-### Business Questions
-
-Describe what you observed and what questions the data raises.
+Replace this with the business question and who needs the answer.
 
 Include:
 
@@ -68,9 +62,40 @@ Include:
 - What data quality issues you noticed
 - What business questions you would want to answer with this data
 
-### Summary
+### Data
 
-Summarize your first look at the smart sales data.
+Replace this with a description of your data.
+
+Include:
+
+- The three data files and what each contains
+- The data source and how it was generated
+- Any data quality issues you noticed
+- Any important limitations or assumptions
+
+### Cleaning
+
+Replace this with the problems you found and how you handled them.
+
+### Warehouse
+
+Replace this with your fact table, dimension tables, and keys.
+
+### Analysis
+
+Replace this with how you sliced, diced, or drilled into the data.
+
+### Findings
+
+Replace this with what you found. Include a chart.
+
+### Recommendation
+
+Replace this with the action you recommend and why.
+
+### Reflection
+
+Replace this with what you learned.
 
 Include:
 

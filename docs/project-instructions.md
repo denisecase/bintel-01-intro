@@ -4,19 +4,14 @@ Use with the [EPIC Workflows](https://professional-analytics.github.io/epic/).
 
 ## Perform a First Technical Modification
 
-Copy `src/bizintel/app_case.py` and
-rename your copy `src/bizintel/app_yourname.py`.
-Use your name or any professional alias, in lowercase with underscores.
-For full credit, include it in the name of each code file you create.
+Open `src/bizintel/app_case.py`.
 
-Make one small change in your copy. Suggestions:
+Make one small change. Suggestions:
 
 - Change a chart title or label.
 - Change a chart palette.
 - Display the bars in a different sort order.
 - Make a log message clearer.
-
-Keep the example files so the original project still runs.
 
 ## Implement a Custom Project (Optional in Module 1)
 
